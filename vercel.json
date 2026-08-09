@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/notify-whatsapp.js": {
+      "maxDuration": 10
+    }
+  }
+}
